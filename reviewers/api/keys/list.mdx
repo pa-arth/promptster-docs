@@ -1,7 +1,7 @@
 ---
 title: "List Provider Keys"
 api: "GET /v1/org/keys"
-description: "List your organization's configured AI provider keys."
+description: "List the Anthropic and OpenAI provider keys your organization has configured, masked, with the IDs you pass as anthropicKeyId or openaiKeyId."
 ---
 
 Returns a masked list of the AI provider keys (Anthropic, OpenAI) your organization has configured. Use the `id` of a key to reference it when creating an assessment via `anthropicKeyId` or `openaiKeyId`.

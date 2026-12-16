@@ -1,7 +1,7 @@
 ---
 title: "Delete Assessment"
 api: "DELETE /v1/assessments/:id"
-description: "Soft-delete an assessment and all its candidate keys."
+description: "Soft-delete an assessment along with all of its candidate keys. Deleted assessments drop out of list results but stay stored for audit purposes."
 ---
 
 Soft-deletes the assessment and all associated candidate keys. Deleted assessments no longer appear in list results but are retained in the database for audit purposes.
