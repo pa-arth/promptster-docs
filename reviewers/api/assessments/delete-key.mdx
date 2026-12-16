@@ -1,7 +1,7 @@
 ---
 title: "Delete Candidate Key"
 api: "DELETE /v1/assessments/:id/keys/:keyId"
-description: "Soft-delete a single candidate key."
+description: "Soft-delete one candidate key so it can no longer be redeemed. The key stays stored for audit purposes but no longer appears when you list keys."
 ---
 
 Soft-deletes a candidate key so it can no longer be redeemed. The key is retained in the database for audit purposes but will not appear in list results.

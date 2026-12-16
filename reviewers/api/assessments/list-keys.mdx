@@ -1,7 +1,7 @@
 ---
 title: "List Candidate Keys"
 api: "GET /v1/assessments/:id/keys"
-description: "List all candidate keys for an assessment."
+description: "List the active candidate keys for an assessment, ordered by creation date, with the total token cost of each candidate's session. Requires an org API key."
 ---
 
 Returns all active (non-deleted) candidate keys for the specified assessment, ordered by creation date. Includes the total token cost for each candidate's session.
